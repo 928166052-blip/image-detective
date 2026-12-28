@@ -1,0 +1,6 @@
+httpx[http2,socks]>=0.28.1
+lxml>=6.1.0
+pyquery>=2.0.1
+fastapi
+pillow
+uvicorn

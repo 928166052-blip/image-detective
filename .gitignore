@@ -1,0 +1,33 @@
+# All user state and credentials
+data/
+.env
+.env.*
+*.bin
+*.sqlite*
+*.db*
+*.pem
+*.key
+*.pfx
+*.log
+*.lnk
+*.zip
+credentials*
+secrets*
+*.local
+# Generated files
+dist/
+node_modules/
+.cache/
+.python/
+.venv/
+.tools/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.bak
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+验收记录/
+版本备份/
